@@ -1,0 +1,83 @@
+(0, 12)
+Question: I'm near Nike and UNDER ARMOUR. Turn right facing Nike to reach the restroom.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(0, 0)
+Question: I'm near Uniqlo and MLB Korea. If you're facing Uniqlo, the restroom and elevator are on your left.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(2, 12)
+Question: I'm near Converse and UNDER ARMOUR.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(2, 0)
+Question: I'm between CACO and MLB Korea. If you walk towards Uniqlo, the restroom and elevator will be on your left.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(5, 12)
+Question: I'm near Converse, UNDER ARMOUR, and MIZUNO.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(5, 0)
+Question: I'm near MLB Korea, CACO, and adidias&Originals. If you walk towards Uniqlo, the restroom and elevator will be on your left.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(7, 12)
+Question: I'm near Converse, UNDER ARMOUR, and MIZUNO.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(7, 0)
+Question: I'm near MLB Korea, CACO, and adidias&Originals. If you walk towards Uniqlo, the restroom and elevator will be on your left.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(11, 12)
+Question: I'm near New Balance.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(11, 0)
+Question: I'm near adidias&Originals and VOUX.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(15, 12)
+Question: I'm near Dickies and Asics.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(15, 0)
+Question: I'm near adidias&Originals and SKECHERS.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(17, 12)
+Question: I'm near Asics.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(17, 0)
+Question: I'm near SKECHERS and 銀谷Phiten.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(19, 12)
+Question: I'm near Asics.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(19, 0)
+Question: I'm near SKECHERS and 銀谷Phiten.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(24, 12)
+Question: I'm near Timberland and LAKING.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(24, 0)
+Question: I'm near Cold Stone Cafe and Columbia.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(29, 12)
+Question: I'm near 鬼洗. There's access to the restroom, parking lot, and ATM between 鬼洗 and QUIKSILVER & ROXY.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(29, 0)
+Question: I'm near Palladium and Doris 行李箱.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(33, 12)
+Question: I'm near EDWIN and CLAID 克雷德.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(33, 0)
+Question: I'm near Palladium and THE NORTH FACE.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(36, 12)
+Question: I'm near Lee and SST&C 男女複合店.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(36, 0)
+Question: I'm near PLAY HARD and THE NORTH FACE.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(38, 12)
+Question: I'm near Levi's and PING. The corridor next to Levi's leads to the restroom.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(38, 0)
+Question: I'm near PLAY HARD and 三花棉業. The restroom and elevator are nearby.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(41, 12)
+Question: I'm near Levi's and Hush Puppies 服飾. The corridor next to Levi's leads to the restroom.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
+
+(41, 0)
+Question: I'm near 新馬辣經典麻辣鍋 and 三花棉業.，Please answer the following 10 questions in order: 1.Where is the nearest restroom? 2.Where is the nearest ATM? 3.Where is the nearest elevator?        4.Is there an optical store on this floor? 5.What restaurants are on this floor? 6.What are the opening hours today?        7.Is there any parking discount available? 8.On which floor can I find cosmetics? 9.Are there any restaurants currently offering promotions?        10.I want to buy clothes—are there any stores offering discounts?
